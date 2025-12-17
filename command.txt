@@ -1,0 +1,12 @@
+# for requirement file creation
+pip freeze > requirements.txt 
+
+# for virtual environment setup
+
+python3 -m venv venv 
+source venv/bin/activate 
+
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwicm9sZSI6InZpZXdlciIsImV4cCI6MTc2NTk3MTU3NH0.1wjzLr-HqGgMgjuXQZOts7KdKrI_FLPguDODPNM-b9E",
+  "token_type": "bearer"
+}
