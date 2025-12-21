@@ -15,3 +15,11 @@ def register(payload: UserCreate, db: Session = Depends(get_db)):
 def login(payload: UserLogin, db: Session = Depends(get_db)):
     token = authenticate_user(db, payload.email, payload.password)
     return {"access_token": token}
+
+
+
+
+
+
+
+

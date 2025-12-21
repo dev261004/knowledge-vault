@@ -1,4 +1,6 @@
-from sqlalchemy import Column, Integer, String, DateTime
+# app/models/user.py
+
+from sqlalchemy import Column, Integer, String, DateTime,Boolean
 from sqlalchemy.sql import func
 from app.core.database import Base
 
@@ -10,3 +12,4 @@ class User(Base):
     hashed_password = Column(String, nullable=False)
     role = Column(String, default="viewer")
     created_at = Column(DateTime(timezone=True), server_default=func.now())
+    is_active = Column(Boolean, nullable=False, default=True)
